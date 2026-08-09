@@ -84,3 +84,11 @@ public struct BalanceBar: View {
         }
     }
 }
+
+#if DEBUG
+#Preview("BalanceBar") {
+    BalanceBar(result: StructuralBalanceKitSamples.sampleResult)
+        .frame(width: 320)
+        .padding()
+}
+#endif

@@ -121,3 +121,9 @@ private extension View {
         #endif
     }
 }
+
+#if DEBUG
+#Preview("StructuralBalanceView") {
+    StructuralBalanceView(store: StructuralBalanceKitSamples.store)
+}
+#endif
