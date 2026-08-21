@@ -4,6 +4,15 @@ Structural balance assessment: Poliquin ratios, McGill core endurance tests, and
 (Athletic Truth Group) load standards, with a pure deterministic compute layer and a
 ready-made SwiftUI assessment flow.
 
+## Components
+
+<!-- SCREENSHOTS:START -->
+| Component | Preview |
+| --- | --- |
+| `BalanceBar` | ![BalanceBar](Docs/img/balance-bar.png) |
+| `StructuralBalanceView` | ![StructuralBalanceView](Docs/img/structural-balance-view.png) |
+<!-- SCREENSHOTS:END -->
+
 ## Requirements
 
 - iOS 17+ / macOS 14+
