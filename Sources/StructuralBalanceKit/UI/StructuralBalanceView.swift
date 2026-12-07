@@ -12,13 +12,26 @@ public struct StructuralBalanceView: View {
     private let store: any AssessmentStore
     @State private var model = SBAssessmentModel()
     @State private var showSaved = false
+    private let embedsNavigationStack: Bool
 
-    public init(store: any AssessmentStore) {
+    /// - Parameter embedsNavigationStack: false when pushing this onto the
+    ///   host app's own `NavigationStack` (a stack inside a stack isn't
+    ///   supported); true when it's a tab or sheet root.
+    public init(store: any AssessmentStore, embedsNavigationStack: Bool = true) {
         self.store = store
+        self.embedsNavigationStack = embedsNavigationStack
     }
 
     public var body: some View {
-        NavigationStack {
+        if embedsNavigationStack {
+            NavigationStack { content }
+        } else {
+            content
+        }
+    }
+
+    private var content: some View {
+        Group {
             List {
                 ReferenceInputView(model: model)
 
